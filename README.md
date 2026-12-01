@@ -4,13 +4,17 @@
 
 Uma estudante perdeu uma garrafa azul na biblioteca. Na portaria há duas garrafas e um casaco azul. Quais itens vale a pena mostrar a ela? O Pista Certa cadastra os objetos encontrados e classifica candidatos sem confundir coincidência com prova de propriedade.
 
-## Caderno interativo para a apresentação
+## Para o professor e para a apresentação
 
-Abra [`docs/index.html`](docs/index.html) em um navegador (ou use o site do GitHub Pages, depois de ativado). A página funciona mesmo offline, sem instalar nada. No balcão, a consulta começa com o caso T02 carregado: troque o local de **Biblioteca** para **Quadra** e observe os IDs mudarem de posição. Abra o **teste de mesa** para explicar o motivo. As abas de código e de testes mostram os fontes e as saídas reais das três implementações; a demonstração visual usa JavaScript, não um compilador embutido.
+**[Abrir o balcão interativo](https://thomfiuza.github.io/pista-certa/)** · **[Roteiro de avaliação](https://thomfiuza.github.io/pista-certa/avaliacao.html)** · **[Ficha de verificação em PDF (1 página)](docs/Ficha_de_verificacao.pdf)**
+
+O roteiro vincula os cinco requisitos do enunciado a trechos dos três programas e aos testes T01–T06. Permite comparar gabarito e saída real e inspecionar uma verificação complementar: as 27 fichas possíveis foram confrontadas com os 27 relatos, em lotes de nove objetos para respeitar o limite do cadastro. Em cada linguagem foram conferidos **729 pares de classificação** (27 fortes, 108 possíveis e 594 não exibidos), além dos IDs, da ordem e dos totais. [Método, entradas, registros e como repetir](testes/matriz/LEIA-ME.md).
+
+Para usar a versão offline, abra [`docs/index.html`](docs/index.html) em um navegador. A página funciona mesmo offline, sem instalar nada. No balcão, a consulta começa com o caso T02 carregado: troque o local de **Biblioteca** para **Quadra** e observe os IDs mudarem de posição. Abra o **teste de mesa** para explicar o motivo. As abas de código e de testes mostram os fontes e as saídas reais das três implementações; a demonstração visual usa JavaScript, não um compilador embutido.
 
 Para publicar o site, se o plano e a visibilidade do repositório permitirem, selecione **Settings → Pages → Deploy from a branch → main → /docs**. Não há processo de build no GitHub: a página já está pronta. Mantenha as versões com nomes e matrículas fora de qualquer site ou repositório público. A página inclui as cópias do relatório com os campos de identificação em branco.
 
-Manutenção: `python3 ferramentas/gerar_site.py` recria a página a partir dos códigos, registros de teste, relatórios e dos arquivos em `ferramentas/site/`. Se o grupo personalizar o relatório para a entrega, mantenha uma cópia sem dados pessoais ao gerar o site.
+Manutenção: `python3 ferramentas/gerar_site.py` recria o balcão e o roteiro a partir dos fontes, registros, relatórios e arquivos em `ferramentas/site/`. Para revisar a ficha impressa, abra `ferramentas/site/ficha.html` no navegador e salve como `docs/Ficha_de_verificacao.pdf` (A4, sem cabeçalho/rodapé do navegador) antes de gerar o site. Se o grupo personalizar o relatório para a entrega, mantenha uma cópia sem dados pessoais ao gerar as páginas.
 
 ## As três implementações
 

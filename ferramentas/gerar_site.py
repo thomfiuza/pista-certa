@@ -37,3 +37,6 @@ pasta.mkdir(exist_ok=True)
 (pasta / 'index.html').write_text(modelo, encoding='utf-8')
 (pasta / '.nojekyll').touch()
 print('Página gerada: docs/index.html — código, testes e relatórios incorporados.')
+# O roteiro técnico expõe apenas evidências validadas e não modifica o relatório do grupo.
+from gerar_avaliacao import gerar as gerar_roteiro
+gerar_roteiro()

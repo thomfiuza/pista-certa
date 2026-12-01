@@ -1,0 +1,228 @@
+PISTA CERTA | Achados e perdidos
+Menu:  0=Sair  1=Cadastrar  2=Buscar
+Tipo:  1=Garrafa  2=Casaco  3=Caderno
+Cor:  1=Azul  2=Preta  3=Verde
+Local:  1=Biblioteca  2=Quadra  3=Laboratório
+Objeto cadastrado: #1
+Menu:  0=Sair  1=Cadastrar  2=Buscar
+Tipo:  1=Garrafa  2=Casaco  3=Caderno
+Cor:  1=Azul  2=Preta  3=Verde
+Local:  1=Biblioteca  2=Quadra  3=Laboratório
+Objeto cadastrado: #2
+Menu:  0=Sair  1=Cadastrar  2=Buscar
+Tipo:  1=Garrafa  2=Casaco  3=Caderno
+Cor:  1=Azul  2=Preta  3=Verde
+Local:  1=Biblioteca  2=Quadra  3=Laboratório
+Objeto cadastrado: #3
+Menu:  0=Sair  1=Cadastrar  2=Buscar
+Tipo:  1=Garrafa  2=Casaco  3=Caderno
+Cor:  1=Azul  2=Preta  3=Verde
+Local:  1=Biblioteca  2=Quadra  3=Laboratório
+Objeto cadastrado: #4
+Menu:  0=Sair  1=Cadastrar  2=Buscar
+Tipo:  1=Garrafa  2=Casaco  3=Caderno
+Cor:  1=Azul  2=Preta  3=Verde
+Local:  1=Biblioteca  2=Quadra  3=Laboratório
+Objeto cadastrado: #5
+Menu:  0=Sair  1=Cadastrar  2=Buscar
+Tipo:  1=Garrafa  2=Casaco  3=Caderno
+Cor:  1=Azul  2=Preta  3=Verde
+Local:  1=Biblioteca  2=Quadra  3=Laboratório
+Objeto cadastrado: #6
+Menu:  0=Sair  1=Cadastrar  2=Buscar
+Tipo:  1=Garrafa  2=Casaco  3=Caderno
+Cor:  1=Azul  2=Preta  3=Verde
+Local:  1=Biblioteca  2=Quadra  3=Laboratório
+Objeto cadastrado: #7
+Menu:  0=Sair  1=Cadastrar  2=Buscar
+Tipo:  1=Garrafa  2=Casaco  3=Caderno
+Cor:  1=Azul  2=Preta  3=Verde
+Local:  1=Biblioteca  2=Quadra  3=Laboratório
+Objeto cadastrado: #8
+Menu:  0=Sair  1=Cadastrar  2=Buscar
+Tipo:  1=Garrafa  2=Casaco  3=Caderno
+Cor:  1=Azul  2=Preta  3=Verde
+Local:  1=Biblioteca  2=Quadra  3=Laboratório
+Objeto cadastrado: #9
+Menu:  0=Sair  1=Cadastrar  2=Buscar
+Tipo:  1=Garrafa  2=Casaco  3=Caderno
+Cor:  1=Azul  2=Preta  3=Verde
+Local:  1=Biblioteca  2=Quadra  3=Laboratório
+Nenhum candidato encontrado.
+Menu:  0=Sair  1=Cadastrar  2=Buscar
+Tipo:  1=Garrafa  2=Casaco  3=Caderno
+Cor:  1=Azul  2=Preta  3=Verde
+Local:  1=Biblioteca  2=Quadra  3=Laboratório
+Nenhum candidato encontrado.
+Menu:  0=Sair  1=Cadastrar  2=Buscar
+Tipo:  1=Garrafa  2=Casaco  3=Caderno
+Cor:  1=Azul  2=Preta  3=Verde
+Local:  1=Biblioteca  2=Quadra  3=Laboratório
+Nenhum candidato encontrado.
+Menu:  0=Sair  1=Cadastrar  2=Buscar
+Tipo:  1=Garrafa  2=Casaco  3=Caderno
+Cor:  1=Azul  2=Preta  3=Verde
+Local:  1=Biblioteca  2=Quadra  3=Laboratório
+Nenhum candidato encontrado.
+Menu:  0=Sair  1=Cadastrar  2=Buscar
+Tipo:  1=Garrafa  2=Casaco  3=Caderno
+Cor:  1=Azul  2=Preta  3=Verde
+Local:  1=Biblioteca  2=Quadra  3=Laboratório
+Nenhum candidato encontrado.
+Menu:  0=Sair  1=Cadastrar  2=Buscar
+Tipo:  1=Garrafa  2=Casaco  3=Caderno
+Cor:  1=Azul  2=Preta  3=Verde
+Local:  1=Biblioteca  2=Quadra  3=Laboratório
+Nenhum candidato encontrado.
+Menu:  0=Sair  1=Cadastrar  2=Buscar
+Tipo:  1=Garrafa  2=Casaco  3=Caderno
+Cor:  1=Azul  2=Preta  3=Verde
+Local:  1=Biblioteca  2=Quadra  3=Laboratório
+Nenhum candidato encontrado.
+Menu:  0=Sair  1=Cadastrar  2=Buscar
+Tipo:  1=Garrafa  2=Casaco  3=Caderno
+Cor:  1=Azul  2=Preta  3=Verde
+Local:  1=Biblioteca  2=Quadra  3=Laboratório
+Nenhum candidato encontrado.
+Menu:  0=Sair  1=Cadastrar  2=Buscar
+Tipo:  1=Garrafa  2=Casaco  3=Caderno
+Cor:  1=Azul  2=Preta  3=Verde
+Local:  1=Biblioteca  2=Quadra  3=Laboratório
+Nenhum candidato encontrado.
+Menu:  0=Sair  1=Cadastrar  2=Buscar
+Tipo:  1=Garrafa  2=Casaco  3=Caderno
+Cor:  1=Azul  2=Preta  3=Verde
+Local:  1=Biblioteca  2=Quadra  3=Laboratório
+FORTE #1 | Casaco | Azul | Biblioteca
+POSSÍVEL #2 | Casaco | Azul | Quadra
+POSSÍVEL #3 | Casaco | Azul | Laboratório
+POSSÍVEL #4 | Casaco | Preta | Biblioteca
+POSSÍVEL #7 | Casaco | Verde | Biblioteca
+Total de candidatos: 5
+Menu:  0=Sair  1=Cadastrar  2=Buscar
+Tipo:  1=Garrafa  2=Casaco  3=Caderno
+Cor:  1=Azul  2=Preta  3=Verde
+Local:  1=Biblioteca  2=Quadra  3=Laboratório
+FORTE #2 | Casaco | Azul | Quadra
+POSSÍVEL #1 | Casaco | Azul | Biblioteca
+POSSÍVEL #3 | Casaco | Azul | Laboratório
+POSSÍVEL #5 | Casaco | Preta | Quadra
+POSSÍVEL #8 | Casaco | Verde | Quadra
+Total de candidatos: 5
+Menu:  0=Sair  1=Cadastrar  2=Buscar
+Tipo:  1=Garrafa  2=Casaco  3=Caderno
+Cor:  1=Azul  2=Preta  3=Verde
+Local:  1=Biblioteca  2=Quadra  3=Laboratório
+FORTE #3 | Casaco | Azul | Laboratório
+POSSÍVEL #1 | Casaco | Azul | Biblioteca
+POSSÍVEL #2 | Casaco | Azul | Quadra
+POSSÍVEL #6 | Casaco | Preta | Laboratório
+POSSÍVEL #9 | Casaco | Verde | Laboratório
+Total de candidatos: 5
+Menu:  0=Sair  1=Cadastrar  2=Buscar
+Tipo:  1=Garrafa  2=Casaco  3=Caderno
+Cor:  1=Azul  2=Preta  3=Verde
+Local:  1=Biblioteca  2=Quadra  3=Laboratório
+FORTE #4 | Casaco | Preta | Biblioteca
+POSSÍVEL #1 | Casaco | Azul | Biblioteca
+POSSÍVEL #5 | Casaco | Preta | Quadra
+POSSÍVEL #6 | Casaco | Preta | Laboratório
+POSSÍVEL #7 | Casaco | Verde | Biblioteca
+Total de candidatos: 5
+Menu:  0=Sair  1=Cadastrar  2=Buscar
+Tipo:  1=Garrafa  2=Casaco  3=Caderno
+Cor:  1=Azul  2=Preta  3=Verde
+Local:  1=Biblioteca  2=Quadra  3=Laboratório
+FORTE #5 | Casaco | Preta | Quadra
+POSSÍVEL #2 | Casaco | Azul | Quadra
+POSSÍVEL #4 | Casaco | Preta | Biblioteca
+POSSÍVEL #6 | Casaco | Preta | Laboratório
+POSSÍVEL #8 | Casaco | Verde | Quadra
+Total de candidatos: 5
+Menu:  0=Sair  1=Cadastrar  2=Buscar
+Tipo:  1=Garrafa  2=Casaco  3=Caderno
+Cor:  1=Azul  2=Preta  3=Verde
+Local:  1=Biblioteca  2=Quadra  3=Laboratório
+FORTE #6 | Casaco | Preta | Laboratório
+POSSÍVEL #3 | Casaco | Azul | Laboratório
+POSSÍVEL #4 | Casaco | Preta | Biblioteca
+POSSÍVEL #5 | Casaco | Preta | Quadra
+POSSÍVEL #9 | Casaco | Verde | Laboratório
+Total de candidatos: 5
+Menu:  0=Sair  1=Cadastrar  2=Buscar
+Tipo:  1=Garrafa  2=Casaco  3=Caderno
+Cor:  1=Azul  2=Preta  3=Verde
+Local:  1=Biblioteca  2=Quadra  3=Laboratório
+FORTE #7 | Casaco | Verde | Biblioteca
+POSSÍVEL #1 | Casaco | Azul | Biblioteca
+POSSÍVEL #4 | Casaco | Preta | Biblioteca
+POSSÍVEL #8 | Casaco | Verde | Quadra
+POSSÍVEL #9 | Casaco | Verde | Laboratório
+Total de candidatos: 5
+Menu:  0=Sair  1=Cadastrar  2=Buscar
+Tipo:  1=Garrafa  2=Casaco  3=Caderno
+Cor:  1=Azul  2=Preta  3=Verde
+Local:  1=Biblioteca  2=Quadra  3=Laboratório
+FORTE #8 | Casaco | Verde | Quadra
+POSSÍVEL #2 | Casaco | Azul | Quadra
+POSSÍVEL #5 | Casaco | Preta | Quadra
+POSSÍVEL #7 | Casaco | Verde | Biblioteca
+POSSÍVEL #9 | Casaco | Verde | Laboratório
+Total de candidatos: 5
+Menu:  0=Sair  1=Cadastrar  2=Buscar
+Tipo:  1=Garrafa  2=Casaco  3=Caderno
+Cor:  1=Azul  2=Preta  3=Verde
+Local:  1=Biblioteca  2=Quadra  3=Laboratório
+FORTE #9 | Casaco | Verde | Laboratório
+POSSÍVEL #3 | Casaco | Azul | Laboratório
+POSSÍVEL #6 | Casaco | Preta | Laboratório
+POSSÍVEL #7 | Casaco | Verde | Biblioteca
+POSSÍVEL #8 | Casaco | Verde | Quadra
+Total de candidatos: 5
+Menu:  0=Sair  1=Cadastrar  2=Buscar
+Tipo:  1=Garrafa  2=Casaco  3=Caderno
+Cor:  1=Azul  2=Preta  3=Verde
+Local:  1=Biblioteca  2=Quadra  3=Laboratório
+Nenhum candidato encontrado.
+Menu:  0=Sair  1=Cadastrar  2=Buscar
+Tipo:  1=Garrafa  2=Casaco  3=Caderno
+Cor:  1=Azul  2=Preta  3=Verde
+Local:  1=Biblioteca  2=Quadra  3=Laboratório
+Nenhum candidato encontrado.
+Menu:  0=Sair  1=Cadastrar  2=Buscar
+Tipo:  1=Garrafa  2=Casaco  3=Caderno
+Cor:  1=Azul  2=Preta  3=Verde
+Local:  1=Biblioteca  2=Quadra  3=Laboratório
+Nenhum candidato encontrado.
+Menu:  0=Sair  1=Cadastrar  2=Buscar
+Tipo:  1=Garrafa  2=Casaco  3=Caderno
+Cor:  1=Azul  2=Preta  3=Verde
+Local:  1=Biblioteca  2=Quadra  3=Laboratório
+Nenhum candidato encontrado.
+Menu:  0=Sair  1=Cadastrar  2=Buscar
+Tipo:  1=Garrafa  2=Casaco  3=Caderno
+Cor:  1=Azul  2=Preta  3=Verde
+Local:  1=Biblioteca  2=Quadra  3=Laboratório
+Nenhum candidato encontrado.
+Menu:  0=Sair  1=Cadastrar  2=Buscar
+Tipo:  1=Garrafa  2=Casaco  3=Caderno
+Cor:  1=Azul  2=Preta  3=Verde
+Local:  1=Biblioteca  2=Quadra  3=Laboratório
+Nenhum candidato encontrado.
+Menu:  0=Sair  1=Cadastrar  2=Buscar
+Tipo:  1=Garrafa  2=Casaco  3=Caderno
+Cor:  1=Azul  2=Preta  3=Verde
+Local:  1=Biblioteca  2=Quadra  3=Laboratório
+Nenhum candidato encontrado.
+Menu:  0=Sair  1=Cadastrar  2=Buscar
+Tipo:  1=Garrafa  2=Casaco  3=Caderno
+Cor:  1=Azul  2=Preta  3=Verde
+Local:  1=Biblioteca  2=Quadra  3=Laboratório
+Nenhum candidato encontrado.
+Menu:  0=Sair  1=Cadastrar  2=Buscar
+Tipo:  1=Garrafa  2=Casaco  3=Caderno
+Cor:  1=Azul  2=Preta  3=Verde
+Local:  1=Biblioteca  2=Quadra  3=Laboratório
+Nenhum candidato encontrado.
+Menu:  0=Sair  1=Cadastrar  2=Buscar
+Triagem encerrada.
