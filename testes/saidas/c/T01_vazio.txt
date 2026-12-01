@@ -1,0 +1,5 @@
+PISTA CERTA | Achados e perdidos
+Menu:  0=Sair  1=Cadastrar  2=Buscar
+Nenhum objeto cadastrado.
+Menu:  0=Sair  1=Cadastrar  2=Buscar
+Triagem encerrada.

@@ -1,0 +1,24 @@
+PISTA CERTA | Achados e perdidos
+Menu:  0=Sair  1=Cadastrar  2=Buscar
+Opção inválida. Tente novamente.
+Menu:  0=Sair  1=Cadastrar  2=Buscar
+Opção inválida. Tente novamente.
+Menu:  0=Sair  1=Cadastrar  2=Buscar
+Tipo:  1=Garrafa  2=Casaco  3=Caderno
+Opção inválida. Tente novamente.
+Tipo:  1=Garrafa  2=Casaco  3=Caderno
+Cor:  1=Azul  2=Preta  3=Verde
+Opção inválida. Tente novamente.
+Cor:  1=Azul  2=Preta  3=Verde
+Local:  1=Biblioteca  2=Quadra  3=Laboratório
+Opção inválida. Tente novamente.
+Local:  1=Biblioteca  2=Quadra  3=Laboratório
+Objeto cadastrado: #1
+Menu:  0=Sair  1=Cadastrar  2=Buscar
+Tipo:  1=Garrafa  2=Casaco  3=Caderno
+Cor:  1=Azul  2=Preta  3=Verde
+Local:  1=Biblioteca  2=Quadra  3=Laboratório
+FORTE #1 | Garrafa | Azul | Biblioteca
+Total de candidatos: 1
+Menu:  0=Sair  1=Cadastrar  2=Buscar
+Triagem encerrada.

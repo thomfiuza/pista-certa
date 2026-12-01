@@ -1,0 +1,61 @@
+PISTA CERTA | Achados e perdidos
+Menu:  0=Sair  1=Cadastrar  2=Buscar
+Tipo:  1=Garrafa  2=Casaco  3=Caderno
+Cor:  1=Azul  2=Preta  3=Verde
+Local:  1=Biblioteca  2=Quadra  3=Laboratório
+Objeto cadastrado: #1
+Menu:  0=Sair  1=Cadastrar  2=Buscar
+Tipo:  1=Garrafa  2=Casaco  3=Caderno
+Cor:  1=Azul  2=Preta  3=Verde
+Local:  1=Biblioteca  2=Quadra  3=Laboratório
+Objeto cadastrado: #2
+Menu:  0=Sair  1=Cadastrar  2=Buscar
+Tipo:  1=Garrafa  2=Casaco  3=Caderno
+Cor:  1=Azul  2=Preta  3=Verde
+Local:  1=Biblioteca  2=Quadra  3=Laboratório
+Objeto cadastrado: #3
+Menu:  0=Sair  1=Cadastrar  2=Buscar
+Tipo:  1=Garrafa  2=Casaco  3=Caderno
+Cor:  1=Azul  2=Preta  3=Verde
+Local:  1=Biblioteca  2=Quadra  3=Laboratório
+Objeto cadastrado: #4
+Menu:  0=Sair  1=Cadastrar  2=Buscar
+Tipo:  1=Garrafa  2=Casaco  3=Caderno
+Cor:  1=Azul  2=Preta  3=Verde
+Local:  1=Biblioteca  2=Quadra  3=Laboratório
+Objeto cadastrado: #5
+Menu:  0=Sair  1=Cadastrar  2=Buscar
+Tipo:  1=Garrafa  2=Casaco  3=Caderno
+Cor:  1=Azul  2=Preta  3=Verde
+Local:  1=Biblioteca  2=Quadra  3=Laboratório
+Objeto cadastrado: #6
+Menu:  0=Sair  1=Cadastrar  2=Buscar
+Tipo:  1=Garrafa  2=Casaco  3=Caderno
+Cor:  1=Azul  2=Preta  3=Verde
+Local:  1=Biblioteca  2=Quadra  3=Laboratório
+Objeto cadastrado: #7
+Menu:  0=Sair  1=Cadastrar  2=Buscar
+Tipo:  1=Garrafa  2=Casaco  3=Caderno
+Cor:  1=Azul  2=Preta  3=Verde
+Local:  1=Biblioteca  2=Quadra  3=Laboratório
+Objeto cadastrado: #8
+Menu:  0=Sair  1=Cadastrar  2=Buscar
+Tipo:  1=Garrafa  2=Casaco  3=Caderno
+Cor:  1=Azul  2=Preta  3=Verde
+Local:  1=Biblioteca  2=Quadra  3=Laboratório
+Objeto cadastrado: #9
+Menu:  0=Sair  1=Cadastrar  2=Buscar
+Tipo:  1=Garrafa  2=Casaco  3=Caderno
+Cor:  1=Azul  2=Preta  3=Verde
+Local:  1=Biblioteca  2=Quadra  3=Laboratório
+Objeto cadastrado: #10
+Menu:  0=Sair  1=Cadastrar  2=Buscar
+Cadastro cheio. Limite: 10 objetos.
+Menu:  0=Sair  1=Cadastrar  2=Buscar
+Tipo:  1=Garrafa  2=Casaco  3=Caderno
+Cor:  1=Azul  2=Preta  3=Verde
+Local:  1=Biblioteca  2=Quadra  3=Laboratório
+FORTE #10 | Caderno | Verde | Laboratório
+Total de candidatos: 1
+Menu:  0=Sair  1=Cadastrar  2=Buscar
+Triagem encerrada.
