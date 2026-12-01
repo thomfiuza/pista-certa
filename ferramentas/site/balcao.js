@@ -11,8 +11,8 @@ function exemplos(){return [[1,1,2],[1,1,1],[2,1,1]].map(([tipo,cor,local],i)=>(
 const vazio=()=>({tipo:'',cor:'',local:''});
 let objetos=exemplos(),consulta=null,ultimo=null,rascunhos={buscar:vazio(),cadastrar:vazio()};
 let atual='',formModo='buscar',origemExemplo='inicio',localExemplo=1;
-const profRotas=new Set(['professor','codigo','testes','matriz','relatorio']);
-const nomesPag={inicio:'Achados e perdidos do campus',buscar:'Procurar objeto',cadastrar:'Cadastrar achado',resultado:'Resultado da busca',exemplo:'Exemplo da garrafa azul',confirmacao:'Cadastro concluído',acervo:'Objetos no balcão',professor:'Para o professor',codigo:'Código e requisitos',testes:'Testes e resultados',matriz:'Verificação complementar',relatorio:'Relatório e ficha'};
+const profRotas=new Set(['professor','codigo','testes','matriz','relatorio','executar']);
+const nomesPag={inicio:'Achados e perdidos do campus',buscar:'Procurar objeto',cadastrar:'Cadastrar achado',resultado:'Resultado da busca',exemplo:'Exemplo da garrafa azul',confirmacao:'Cadastro concluído',acervo:'Objetos no balcão',professor:'Para o professor',codigo:'Código e requisitos',testes:'Testes e resultados',matriz:'Verificação complementar',relatorio:'Relatório e ficha',executar:'Executar no meu compilador'};
 const aliases={balcao:'inicio',principal:'professor',avaliacao:'professor',requisitos:'codigo',cenarios:'testes',ficha:'relatorio',regra:'exemplo',resultados:'resultado',conteudo:'inicio'};
 function resolver(nome){const k=aliases[nome]||nome;return Object.hasOwn(nomesPag,k)?k:document.body.dataset.entrada;}
 function navegar(para){const r=resolver(para);if(r==='exemplo' && atual!=='exemplo'){origemExemplo=profRotas.has(atual)?'professor':'inicio';localExemplo=1;}

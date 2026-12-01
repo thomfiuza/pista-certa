@@ -1,0 +1,565 @@
+{
+  "revisao_publica_dos_fontes": "388e1db5fdbf1000834e243f54a7d023f72fb331",
+  "ambientes": [
+    {
+      "id": "studio",
+      "linguagem": "portugol",
+      "ambiente": "Portugol Studio 2.7.5",
+      "alvo": "Linux x86-64",
+      "como_foi_executado": "Console da instalação oficial: java -Dfile.encoding=UTF-8 -jar aplicacao/portugol-console.jar <arquivo.por> -no-wait (a partir da pasta de instalação).",
+      "formato_do_console": "texto",
+      "sha256_fonte": "9a7ea7144967d9caf0a7857536c9ba6dc9a92c326c0c2f90660d713427ad071f",
+      "execucoes": {
+        "T01_vazio": {
+          "sha256_entrada": "4f3bcd001d9fa430c93c8f1b3e204706c5f790a89974cff5faede5972f408dbf",
+          "sha256_console": "2f9e08d1af7e1d4db410187338fe92a3beaf8a4768b1bf86f992c99aa90e34cb",
+          "sha256_saida_conferida": "2f9e08d1af7e1d4db410187338fe92a3beaf8a4768b1bf86f992c99aa90e34cb"
+        },
+        "T02_prioridade": {
+          "sha256_entrada": "fc81a33427704527441b783f164c6af37ea23a8731d4918660ed035263a3e052",
+          "sha256_console": "0684776cb1f4862abd9676202a9e8b84f3e546b79a54964ffcf8b1dd2fc488bd",
+          "sha256_saida_conferida": "0684776cb1f4862abd9676202a9e8b84f3e546b79a54964ffcf8b1dd2fc488bd"
+        },
+        "T03_sem_candidato": {
+          "sha256_entrada": "ae50b247c9d846591ea684e10374114e6ee1ed5a1ff5854f07a17894f46638e6",
+          "sha256_console": "148ccec38e0ecb13cac7efb4dff2e2c24cebc82e355ef44102c8e652c0008bc3",
+          "sha256_saida_conferida": "148ccec38e0ecb13cac7efb4dff2e2c24cebc82e355ef44102c8e652c0008bc3"
+        },
+        "T04_empate": {
+          "sha256_entrada": "08c0a261d346c1ffa6a91bdfb1f32232020b7310f112ac6915ad6d106dc9634f",
+          "sha256_console": "542b528b1b36c3a8f1c9381661888dfcf09cb896b134c15c448fe784da224fef",
+          "sha256_saida_conferida": "542b528b1b36c3a8f1c9381661888dfcf09cb896b134c15c448fe784da224fef"
+        },
+        "T05_validacao": {
+          "sha256_entrada": "98f547dc4bba6a63fa46033d51f93fecf89e5fe8dd61dc8c24d91242bbbf7e96",
+          "sha256_console": "6aade707630d2ea6f0cf185835bf62eb64075a746306cd5956638c371cd85e5b",
+          "sha256_saida_conferida": "6aade707630d2ea6f0cf185835bf62eb64075a746306cd5956638c371cd85e5b"
+        },
+        "T06_limite": {
+          "sha256_entrada": "fcf27bff9874bfb6fd6064d15cdcb240e2d0b2cf9a8c6b1738390531b1385415",
+          "sha256_console": "fde6a6bea50b95de9f05d418e094b887090f021cc593615cff009d0e9f48ebe1",
+          "sha256_saida_conferida": "fde6a6bea50b95de9f05d418e094b887090f021cc593615cff009d0e9f48ebe1"
+        },
+        "lote1": {
+          "sha256_entrada": "1b8d76b714350ff824118848ec0b690fc1e9c61041b44b196f7430e2d3ffbe0a",
+          "sha256_console": "b13317ce6ee0c5497816df2f1905b333bd5df23d7a0ca4cc20f1da7ae70ccad4",
+          "sha256_saida_conferida": "b13317ce6ee0c5497816df2f1905b333bd5df23d7a0ca4cc20f1da7ae70ccad4"
+        },
+        "lote2": {
+          "sha256_entrada": "190e8e8314b8cd2b0e4298f051ac7b13bbbec85950e36e10075ee62ac7bd8d5e",
+          "sha256_console": "5410011dec40b336478510c170e47abab654ab2bf5d1cc9da1e123f9c8ef2953",
+          "sha256_saida_conferida": "5410011dec40b336478510c170e47abab654ab2bf5d1cc9da1e123f9c8ef2953"
+        },
+        "lote3": {
+          "sha256_entrada": "49f34f17f5aff6eac801912a1b9a8a48cae30892b90be9326d5383e92befa5d0",
+          "sha256_console": "17af55a6dcb3ae571db81cdb4dac0392905e19768319f782348de7689609f68d",
+          "sha256_saida_conferida": "17af55a6dcb3ae571db81cdb4dac0392905e19768319f782348de7689609f68d"
+        }
+      }
+    },
+    {
+      "id": "webstudio",
+      "linguagem": "portugol",
+      "ambiente": "Portugol Webstudio · 446aeb4",
+      "alvo": "Chromium 159.0.8154.6 / Linux x86-64",
+      "como_foi_executado": "Abrir arquivo .por em https://portugol.dev/, Executar, colar a entrada completa no console após o primeiro menu e copiar a saída integral.",
+      "formato_do_console": "webstudio",
+      "sha256_fonte": "9a7ea7144967d9caf0a7857536c9ba6dc9a92c326c0c2f90660d713427ad071f",
+      "execucoes": {
+        "T01_vazio": {
+          "sha256_entrada": "4f3bcd001d9fa430c93c8f1b3e204706c5f790a89974cff5faede5972f408dbf",
+          "sha256_console": "491989522fd54ff51b8c635f712c01fb620bce3bbd048120a67d390ef7437a86",
+          "sha256_saida_conferida": "2f9e08d1af7e1d4db410187338fe92a3beaf8a4768b1bf86f992c99aa90e34cb"
+        },
+        "T02_prioridade": {
+          "sha256_entrada": "fc81a33427704527441b783f164c6af37ea23a8731d4918660ed035263a3e052",
+          "sha256_console": "218bcc3053d01fc616b91773cb0e7b0c2efa3f77ee6d505a7d8dfdaf4b668590",
+          "sha256_saida_conferida": "0684776cb1f4862abd9676202a9e8b84f3e546b79a54964ffcf8b1dd2fc488bd"
+        },
+        "T03_sem_candidato": {
+          "sha256_entrada": "ae50b247c9d846591ea684e10374114e6ee1ed5a1ff5854f07a17894f46638e6",
+          "sha256_console": "178e5ef45646c678b6c81b223c4e37b1c94eca48250c3447d13f16e9bb84c7f6",
+          "sha256_saida_conferida": "148ccec38e0ecb13cac7efb4dff2e2c24cebc82e355ef44102c8e652c0008bc3"
+        },
+        "T04_empate": {
+          "sha256_entrada": "08c0a261d346c1ffa6a91bdfb1f32232020b7310f112ac6915ad6d106dc9634f",
+          "sha256_console": "ecf7608abc421c75345ff9028ba9a2d2125605cd65b8080e50893026fede93a4",
+          "sha256_saida_conferida": "542b528b1b36c3a8f1c9381661888dfcf09cb896b134c15c448fe784da224fef"
+        },
+        "T05_validacao": {
+          "sha256_entrada": "98f547dc4bba6a63fa46033d51f93fecf89e5fe8dd61dc8c24d91242bbbf7e96",
+          "sha256_console": "1488d09a669219851621acb083430b7070d29a7c02986bf8d542122c70bebb9d",
+          "sha256_saida_conferida": "6aade707630d2ea6f0cf185835bf62eb64075a746306cd5956638c371cd85e5b"
+        },
+        "T06_limite": {
+          "sha256_entrada": "fcf27bff9874bfb6fd6064d15cdcb240e2d0b2cf9a8c6b1738390531b1385415",
+          "sha256_console": "f50447ac43eda24a8c81091cb1fb0d1f7621507a2df0aa5b93d327088bbe4810",
+          "sha256_saida_conferida": "fde6a6bea50b95de9f05d418e094b887090f021cc593615cff009d0e9f48ebe1"
+        },
+        "lote1": {
+          "sha256_entrada": "1b8d76b714350ff824118848ec0b690fc1e9c61041b44b196f7430e2d3ffbe0a",
+          "sha256_console": "cbf052de3478e73077e7bfc2e7f73676ddda393cf2d572920d782d1713d5b557",
+          "sha256_saida_conferida": "b13317ce6ee0c5497816df2f1905b333bd5df23d7a0ca4cc20f1da7ae70ccad4"
+        },
+        "lote2": {
+          "sha256_entrada": "190e8e8314b8cd2b0e4298f051ac7b13bbbec85950e36e10075ee62ac7bd8d5e",
+          "sha256_console": "8434539805f9f12c10111a30da0916009bd966b73d9de7f32a6b0ea7ee5c8bbc",
+          "sha256_saida_conferida": "5410011dec40b336478510c170e47abab654ab2bf5d1cc9da1e123f9c8ef2953"
+        },
+        "lote3": {
+          "sha256_entrada": "49f34f17f5aff6eac801912a1b9a8a48cae30892b90be9326d5383e92befa5d0",
+          "sha256_console": "d0c37a20198209e0f57345b46de73b180ba57b209231d8050a69db355ac81b93",
+          "sha256_saida_conferida": "17af55a6dcb3ae571db81cdb4dac0392905e19768319f782348de7689609f68d"
+        }
+      }
+    },
+    {
+      "id": "mobile",
+      "linguagem": "portugol",
+      "ambiente": "Portugol Web de Erick Weil · 4f150fb",
+      "alvo": "Linux x86-64 · Node.js 20.20.2",
+      "como_foi_executado": "Revisão 4f150fb9ef58fef7e93ef8ceb8b932093f47f5c5 de erickweil/portugolweb: node terminal.js --programa <arquivo.por> --tempo 0 --js 0. Executor de linha de comando; não é o Webstudio.",
+      "formato_do_console": "mobile",
+      "sha256_fonte": "9a7ea7144967d9caf0a7857536c9ba6dc9a92c326c0c2f90660d713427ad071f",
+      "execucoes": {
+        "T01_vazio": {
+          "sha256_entrada": "4f3bcd001d9fa430c93c8f1b3e204706c5f790a89974cff5faede5972f408dbf",
+          "sha256_console": "c4c5ee8687c6f53f07a6e66b9d5998b1d986458494b60cd1fb6e89ad44ab1b9f",
+          "sha256_saida_conferida": "2f9e08d1af7e1d4db410187338fe92a3beaf8a4768b1bf86f992c99aa90e34cb"
+        },
+        "T02_prioridade": {
+          "sha256_entrada": "fc81a33427704527441b783f164c6af37ea23a8731d4918660ed035263a3e052",
+          "sha256_console": "425f04e301a04b3725708bc4609acefc49b8d7ee5cf18afaedb8284e9a871530",
+          "sha256_saida_conferida": "0684776cb1f4862abd9676202a9e8b84f3e546b79a54964ffcf8b1dd2fc488bd"
+        },
+        "T03_sem_candidato": {
+          "sha256_entrada": "ae50b247c9d846591ea684e10374114e6ee1ed5a1ff5854f07a17894f46638e6",
+          "sha256_console": "75ce43813d23c125b601ef9e1a75e471f6280a0605069d4a11562ff0c482b9fc",
+          "sha256_saida_conferida": "148ccec38e0ecb13cac7efb4dff2e2c24cebc82e355ef44102c8e652c0008bc3"
+        },
+        "T04_empate": {
+          "sha256_entrada": "08c0a261d346c1ffa6a91bdfb1f32232020b7310f112ac6915ad6d106dc9634f",
+          "sha256_console": "b0357c45a5c571e985f4eb6de9941e9f9e153d4bc494c34daa07c4f9f94f5143",
+          "sha256_saida_conferida": "542b528b1b36c3a8f1c9381661888dfcf09cb896b134c15c448fe784da224fef"
+        },
+        "T05_validacao": {
+          "sha256_entrada": "98f547dc4bba6a63fa46033d51f93fecf89e5fe8dd61dc8c24d91242bbbf7e96",
+          "sha256_console": "433ff21ef350841ebca731be30fd7bab1c964c08bae6d57266f17663732edc93",
+          "sha256_saida_conferida": "6aade707630d2ea6f0cf185835bf62eb64075a746306cd5956638c371cd85e5b"
+        },
+        "T06_limite": {
+          "sha256_entrada": "fcf27bff9874bfb6fd6064d15cdcb240e2d0b2cf9a8c6b1738390531b1385415",
+          "sha256_console": "9e98874b43bd229b970431e91e1a8499590753f210156d42cbd1564fcc541de7",
+          "sha256_saida_conferida": "fde6a6bea50b95de9f05d418e094b887090f021cc593615cff009d0e9f48ebe1"
+        },
+        "lote1": {
+          "sha256_entrada": "1b8d76b714350ff824118848ec0b690fc1e9c61041b44b196f7430e2d3ffbe0a",
+          "sha256_console": "642df65642d2fc7f7172c9c66175fd326377d074df0b317572ba315bbb74ca51",
+          "sha256_saida_conferida": "b13317ce6ee0c5497816df2f1905b333bd5df23d7a0ca4cc20f1da7ae70ccad4"
+        },
+        "lote2": {
+          "sha256_entrada": "190e8e8314b8cd2b0e4298f051ac7b13bbbec85950e36e10075ee62ac7bd8d5e",
+          "sha256_console": "6867923f96a79f6406875f0276fd699e96858bd6366cebc1ee94aa18e781450a",
+          "sha256_saida_conferida": "5410011dec40b336478510c170e47abab654ab2bf5d1cc9da1e123f9c8ef2953"
+        },
+        "lote3": {
+          "sha256_entrada": "49f34f17f5aff6eac801912a1b9a8a48cae30892b90be9326d5383e92befa5d0",
+          "sha256_console": "273ccff8c2e841d42c7f7840ac31f8aee2dbf88de05d6ce18e598c4481650d66",
+          "sha256_saida_conferida": "17af55a6dcb3ae571db81cdb4dac0392905e19768319f782348de7689609f68d"
+        }
+      }
+    },
+    {
+      "id": "gcc-c99",
+      "linguagem": "c",
+      "ambiente": "GCC 14.2.0 · C99",
+      "alvo": "Linux x86-64",
+      "como_foi_executado": "gcc -std=c99 -O2 -Wall -Wextra -pedantic-errors -Werror pista_certa.c -o pista_certa; ./pista_certa",
+      "formato_do_console": "texto",
+      "sha256_fonte": "0a7ff193d33a6902f5184fc838d16a260320518d55d3246bd8c9b5f0e2ce001f",
+      "execucoes": {
+        "T01_vazio": {
+          "sha256_entrada": "4f3bcd001d9fa430c93c8f1b3e204706c5f790a89974cff5faede5972f408dbf",
+          "sha256_console": "2f9e08d1af7e1d4db410187338fe92a3beaf8a4768b1bf86f992c99aa90e34cb",
+          "sha256_saida_conferida": "2f9e08d1af7e1d4db410187338fe92a3beaf8a4768b1bf86f992c99aa90e34cb"
+        },
+        "T02_prioridade": {
+          "sha256_entrada": "fc81a33427704527441b783f164c6af37ea23a8731d4918660ed035263a3e052",
+          "sha256_console": "0684776cb1f4862abd9676202a9e8b84f3e546b79a54964ffcf8b1dd2fc488bd",
+          "sha256_saida_conferida": "0684776cb1f4862abd9676202a9e8b84f3e546b79a54964ffcf8b1dd2fc488bd"
+        },
+        "T03_sem_candidato": {
+          "sha256_entrada": "ae50b247c9d846591ea684e10374114e6ee1ed5a1ff5854f07a17894f46638e6",
+          "sha256_console": "148ccec38e0ecb13cac7efb4dff2e2c24cebc82e355ef44102c8e652c0008bc3",
+          "sha256_saida_conferida": "148ccec38e0ecb13cac7efb4dff2e2c24cebc82e355ef44102c8e652c0008bc3"
+        },
+        "T04_empate": {
+          "sha256_entrada": "08c0a261d346c1ffa6a91bdfb1f32232020b7310f112ac6915ad6d106dc9634f",
+          "sha256_console": "542b528b1b36c3a8f1c9381661888dfcf09cb896b134c15c448fe784da224fef",
+          "sha256_saida_conferida": "542b528b1b36c3a8f1c9381661888dfcf09cb896b134c15c448fe784da224fef"
+        },
+        "T05_validacao": {
+          "sha256_entrada": "98f547dc4bba6a63fa46033d51f93fecf89e5fe8dd61dc8c24d91242bbbf7e96",
+          "sha256_console": "6aade707630d2ea6f0cf185835bf62eb64075a746306cd5956638c371cd85e5b",
+          "sha256_saida_conferida": "6aade707630d2ea6f0cf185835bf62eb64075a746306cd5956638c371cd85e5b"
+        },
+        "T06_limite": {
+          "sha256_entrada": "fcf27bff9874bfb6fd6064d15cdcb240e2d0b2cf9a8c6b1738390531b1385415",
+          "sha256_console": "fde6a6bea50b95de9f05d418e094b887090f021cc593615cff009d0e9f48ebe1",
+          "sha256_saida_conferida": "fde6a6bea50b95de9f05d418e094b887090f021cc593615cff009d0e9f48ebe1"
+        },
+        "lote1": {
+          "sha256_entrada": "1b8d76b714350ff824118848ec0b690fc1e9c61041b44b196f7430e2d3ffbe0a",
+          "sha256_console": "b13317ce6ee0c5497816df2f1905b333bd5df23d7a0ca4cc20f1da7ae70ccad4",
+          "sha256_saida_conferida": "b13317ce6ee0c5497816df2f1905b333bd5df23d7a0ca4cc20f1da7ae70ccad4"
+        },
+        "lote2": {
+          "sha256_entrada": "190e8e8314b8cd2b0e4298f051ac7b13bbbec85950e36e10075ee62ac7bd8d5e",
+          "sha256_console": "5410011dec40b336478510c170e47abab654ab2bf5d1cc9da1e123f9c8ef2953",
+          "sha256_saida_conferida": "5410011dec40b336478510c170e47abab654ab2bf5d1cc9da1e123f9c8ef2953"
+        },
+        "lote3": {
+          "sha256_entrada": "49f34f17f5aff6eac801912a1b9a8a48cae30892b90be9326d5383e92befa5d0",
+          "sha256_console": "17af55a6dcb3ae571db81cdb4dac0392905e19768319f782348de7689609f68d",
+          "sha256_saida_conferida": "17af55a6dcb3ae571db81cdb4dac0392905e19768319f782348de7689609f68d"
+        }
+      }
+    },
+    {
+      "id": "gcc-c11",
+      "linguagem": "c",
+      "ambiente": "GCC 14.2.0 · C11",
+      "alvo": "Linux x86-64",
+      "como_foi_executado": "gcc -std=c11 -O2 -Wall -Wextra -pedantic-errors -Werror pista_certa.c -o pista_certa; ./pista_certa",
+      "formato_do_console": "texto",
+      "sha256_fonte": "0a7ff193d33a6902f5184fc838d16a260320518d55d3246bd8c9b5f0e2ce001f",
+      "execucoes": {
+        "T01_vazio": {
+          "sha256_entrada": "4f3bcd001d9fa430c93c8f1b3e204706c5f790a89974cff5faede5972f408dbf",
+          "sha256_console": "2f9e08d1af7e1d4db410187338fe92a3beaf8a4768b1bf86f992c99aa90e34cb",
+          "sha256_saida_conferida": "2f9e08d1af7e1d4db410187338fe92a3beaf8a4768b1bf86f992c99aa90e34cb"
+        },
+        "T02_prioridade": {
+          "sha256_entrada": "fc81a33427704527441b783f164c6af37ea23a8731d4918660ed035263a3e052",
+          "sha256_console": "0684776cb1f4862abd9676202a9e8b84f3e546b79a54964ffcf8b1dd2fc488bd",
+          "sha256_saida_conferida": "0684776cb1f4862abd9676202a9e8b84f3e546b79a54964ffcf8b1dd2fc488bd"
+        },
+        "T03_sem_candidato": {
+          "sha256_entrada": "ae50b247c9d846591ea684e10374114e6ee1ed5a1ff5854f07a17894f46638e6",
+          "sha256_console": "148ccec38e0ecb13cac7efb4dff2e2c24cebc82e355ef44102c8e652c0008bc3",
+          "sha256_saida_conferida": "148ccec38e0ecb13cac7efb4dff2e2c24cebc82e355ef44102c8e652c0008bc3"
+        },
+        "T04_empate": {
+          "sha256_entrada": "08c0a261d346c1ffa6a91bdfb1f32232020b7310f112ac6915ad6d106dc9634f",
+          "sha256_console": "542b528b1b36c3a8f1c9381661888dfcf09cb896b134c15c448fe784da224fef",
+          "sha256_saida_conferida": "542b528b1b36c3a8f1c9381661888dfcf09cb896b134c15c448fe784da224fef"
+        },
+        "T05_validacao": {
+          "sha256_entrada": "98f547dc4bba6a63fa46033d51f93fecf89e5fe8dd61dc8c24d91242bbbf7e96",
+          "sha256_console": "6aade707630d2ea6f0cf185835bf62eb64075a746306cd5956638c371cd85e5b",
+          "sha256_saida_conferida": "6aade707630d2ea6f0cf185835bf62eb64075a746306cd5956638c371cd85e5b"
+        },
+        "T06_limite": {
+          "sha256_entrada": "fcf27bff9874bfb6fd6064d15cdcb240e2d0b2cf9a8c6b1738390531b1385415",
+          "sha256_console": "fde6a6bea50b95de9f05d418e094b887090f021cc593615cff009d0e9f48ebe1",
+          "sha256_saida_conferida": "fde6a6bea50b95de9f05d418e094b887090f021cc593615cff009d0e9f48ebe1"
+        },
+        "lote1": {
+          "sha256_entrada": "1b8d76b714350ff824118848ec0b690fc1e9c61041b44b196f7430e2d3ffbe0a",
+          "sha256_console": "b13317ce6ee0c5497816df2f1905b333bd5df23d7a0ca4cc20f1da7ae70ccad4",
+          "sha256_saida_conferida": "b13317ce6ee0c5497816df2f1905b333bd5df23d7a0ca4cc20f1da7ae70ccad4"
+        },
+        "lote2": {
+          "sha256_entrada": "190e8e8314b8cd2b0e4298f051ac7b13bbbec85950e36e10075ee62ac7bd8d5e",
+          "sha256_console": "5410011dec40b336478510c170e47abab654ab2bf5d1cc9da1e123f9c8ef2953",
+          "sha256_saida_conferida": "5410011dec40b336478510c170e47abab654ab2bf5d1cc9da1e123f9c8ef2953"
+        },
+        "lote3": {
+          "sha256_entrada": "49f34f17f5aff6eac801912a1b9a8a48cae30892b90be9326d5383e92befa5d0",
+          "sha256_console": "17af55a6dcb3ae571db81cdb4dac0392905e19768319f782348de7689609f68d",
+          "sha256_saida_conferida": "17af55a6dcb3ae571db81cdb4dac0392905e19768319f782348de7689609f68d"
+        }
+      }
+    },
+    {
+      "id": "clang-c11",
+      "linguagem": "c",
+      "ambiente": "Clang 19.1.7 · C11",
+      "alvo": "Linux x86-64",
+      "como_foi_executado": "clang-19 -std=c11 -O2 -Wall -Wextra -pedantic-errors -Werror pista_certa.c -o pista_certa; ./pista_certa",
+      "formato_do_console": "texto",
+      "sha256_fonte": "0a7ff193d33a6902f5184fc838d16a260320518d55d3246bd8c9b5f0e2ce001f",
+      "execucoes": {
+        "T01_vazio": {
+          "sha256_entrada": "4f3bcd001d9fa430c93c8f1b3e204706c5f790a89974cff5faede5972f408dbf",
+          "sha256_console": "2f9e08d1af7e1d4db410187338fe92a3beaf8a4768b1bf86f992c99aa90e34cb",
+          "sha256_saida_conferida": "2f9e08d1af7e1d4db410187338fe92a3beaf8a4768b1bf86f992c99aa90e34cb"
+        },
+        "T02_prioridade": {
+          "sha256_entrada": "fc81a33427704527441b783f164c6af37ea23a8731d4918660ed035263a3e052",
+          "sha256_console": "0684776cb1f4862abd9676202a9e8b84f3e546b79a54964ffcf8b1dd2fc488bd",
+          "sha256_saida_conferida": "0684776cb1f4862abd9676202a9e8b84f3e546b79a54964ffcf8b1dd2fc488bd"
+        },
+        "T03_sem_candidato": {
+          "sha256_entrada": "ae50b247c9d846591ea684e10374114e6ee1ed5a1ff5854f07a17894f46638e6",
+          "sha256_console": "148ccec38e0ecb13cac7efb4dff2e2c24cebc82e355ef44102c8e652c0008bc3",
+          "sha256_saida_conferida": "148ccec38e0ecb13cac7efb4dff2e2c24cebc82e355ef44102c8e652c0008bc3"
+        },
+        "T04_empate": {
+          "sha256_entrada": "08c0a261d346c1ffa6a91bdfb1f32232020b7310f112ac6915ad6d106dc9634f",
+          "sha256_console": "542b528b1b36c3a8f1c9381661888dfcf09cb896b134c15c448fe784da224fef",
+          "sha256_saida_conferida": "542b528b1b36c3a8f1c9381661888dfcf09cb896b134c15c448fe784da224fef"
+        },
+        "T05_validacao": {
+          "sha256_entrada": "98f547dc4bba6a63fa46033d51f93fecf89e5fe8dd61dc8c24d91242bbbf7e96",
+          "sha256_console": "6aade707630d2ea6f0cf185835bf62eb64075a746306cd5956638c371cd85e5b",
+          "sha256_saida_conferida": "6aade707630d2ea6f0cf185835bf62eb64075a746306cd5956638c371cd85e5b"
+        },
+        "T06_limite": {
+          "sha256_entrada": "fcf27bff9874bfb6fd6064d15cdcb240e2d0b2cf9a8c6b1738390531b1385415",
+          "sha256_console": "fde6a6bea50b95de9f05d418e094b887090f021cc593615cff009d0e9f48ebe1",
+          "sha256_saida_conferida": "fde6a6bea50b95de9f05d418e094b887090f021cc593615cff009d0e9f48ebe1"
+        },
+        "lote1": {
+          "sha256_entrada": "1b8d76b714350ff824118848ec0b690fc1e9c61041b44b196f7430e2d3ffbe0a",
+          "sha256_console": "b13317ce6ee0c5497816df2f1905b333bd5df23d7a0ca4cc20f1da7ae70ccad4",
+          "sha256_saida_conferida": "b13317ce6ee0c5497816df2f1905b333bd5df23d7a0ca4cc20f1da7ae70ccad4"
+        },
+        "lote2": {
+          "sha256_entrada": "190e8e8314b8cd2b0e4298f051ac7b13bbbec85950e36e10075ee62ac7bd8d5e",
+          "sha256_console": "5410011dec40b336478510c170e47abab654ab2bf5d1cc9da1e123f9c8ef2953",
+          "sha256_saida_conferida": "5410011dec40b336478510c170e47abab654ab2bf5d1cc9da1e123f9c8ef2953"
+        },
+        "lote3": {
+          "sha256_entrada": "49f34f17f5aff6eac801912a1b9a8a48cae30892b90be9326d5383e92befa5d0",
+          "sha256_console": "17af55a6dcb3ae571db81cdb4dac0392905e19768319f782348de7689609f68d",
+          "sha256_saida_conferida": "17af55a6dcb3ae571db81cdb4dac0392905e19768319f782348de7689609f68d"
+        }
+      }
+    },
+    {
+      "id": "tinycc",
+      "linguagem": "c",
+      "ambiente": "TinyCC 0.9.27",
+      "alvo": "Linux x86-64",
+      "como_foi_executado": "tcc -Wall -Werror pista_certa.c -o pista_certa; ./pista_certa",
+      "formato_do_console": "texto",
+      "sha256_fonte": "0a7ff193d33a6902f5184fc838d16a260320518d55d3246bd8c9b5f0e2ce001f",
+      "execucoes": {
+        "T01_vazio": {
+          "sha256_entrada": "4f3bcd001d9fa430c93c8f1b3e204706c5f790a89974cff5faede5972f408dbf",
+          "sha256_console": "2f9e08d1af7e1d4db410187338fe92a3beaf8a4768b1bf86f992c99aa90e34cb",
+          "sha256_saida_conferida": "2f9e08d1af7e1d4db410187338fe92a3beaf8a4768b1bf86f992c99aa90e34cb"
+        },
+        "T02_prioridade": {
+          "sha256_entrada": "fc81a33427704527441b783f164c6af37ea23a8731d4918660ed035263a3e052",
+          "sha256_console": "0684776cb1f4862abd9676202a9e8b84f3e546b79a54964ffcf8b1dd2fc488bd",
+          "sha256_saida_conferida": "0684776cb1f4862abd9676202a9e8b84f3e546b79a54964ffcf8b1dd2fc488bd"
+        },
+        "T03_sem_candidato": {
+          "sha256_entrada": "ae50b247c9d846591ea684e10374114e6ee1ed5a1ff5854f07a17894f46638e6",
+          "sha256_console": "148ccec38e0ecb13cac7efb4dff2e2c24cebc82e355ef44102c8e652c0008bc3",
+          "sha256_saida_conferida": "148ccec38e0ecb13cac7efb4dff2e2c24cebc82e355ef44102c8e652c0008bc3"
+        },
+        "T04_empate": {
+          "sha256_entrada": "08c0a261d346c1ffa6a91bdfb1f32232020b7310f112ac6915ad6d106dc9634f",
+          "sha256_console": "542b528b1b36c3a8f1c9381661888dfcf09cb896b134c15c448fe784da224fef",
+          "sha256_saida_conferida": "542b528b1b36c3a8f1c9381661888dfcf09cb896b134c15c448fe784da224fef"
+        },
+        "T05_validacao": {
+          "sha256_entrada": "98f547dc4bba6a63fa46033d51f93fecf89e5fe8dd61dc8c24d91242bbbf7e96",
+          "sha256_console": "6aade707630d2ea6f0cf185835bf62eb64075a746306cd5956638c371cd85e5b",
+          "sha256_saida_conferida": "6aade707630d2ea6f0cf185835bf62eb64075a746306cd5956638c371cd85e5b"
+        },
+        "T06_limite": {
+          "sha256_entrada": "fcf27bff9874bfb6fd6064d15cdcb240e2d0b2cf9a8c6b1738390531b1385415",
+          "sha256_console": "fde6a6bea50b95de9f05d418e094b887090f021cc593615cff009d0e9f48ebe1",
+          "sha256_saida_conferida": "fde6a6bea50b95de9f05d418e094b887090f021cc593615cff009d0e9f48ebe1"
+        },
+        "lote1": {
+          "sha256_entrada": "1b8d76b714350ff824118848ec0b690fc1e9c61041b44b196f7430e2d3ffbe0a",
+          "sha256_console": "b13317ce6ee0c5497816df2f1905b333bd5df23d7a0ca4cc20f1da7ae70ccad4",
+          "sha256_saida_conferida": "b13317ce6ee0c5497816df2f1905b333bd5df23d7a0ca4cc20f1da7ae70ccad4"
+        },
+        "lote2": {
+          "sha256_entrada": "190e8e8314b8cd2b0e4298f051ac7b13bbbec85950e36e10075ee62ac7bd8d5e",
+          "sha256_console": "5410011dec40b336478510c170e47abab654ab2bf5d1cc9da1e123f9c8ef2953",
+          "sha256_saida_conferida": "5410011dec40b336478510c170e47abab654ab2bf5d1cc9da1e123f9c8ef2953"
+        },
+        "lote3": {
+          "sha256_entrada": "49f34f17f5aff6eac801912a1b9a8a48cae30892b90be9326d5383e92befa5d0",
+          "sha256_console": "17af55a6dcb3ae571db81cdb4dac0392905e19768319f782348de7689609f68d",
+          "sha256_saida_conferida": "17af55a6dcb3ae571db81cdb4dac0392905e19768319f782348de7689609f68d"
+        }
+      }
+    },
+    {
+      "id": "mingw",
+      "linguagem": "c",
+      "ambiente": "MinGW-w64 GCC 14-posix · C11",
+      "alvo": "Executável Windows x86-64 em Wine 10.0 / Linux; não é Windows nativo.",
+      "como_foi_executado": "x86_64-w64-mingw32-gcc-posix -std=c11 -O2 -Wall -Wextra -Wpedantic -Werror -finput-charset=UTF-8 -fexec-charset=UTF-8 pista_certa.c -o pista_certa.exe; execução de cada caso com cmd, stdin e stdout redirecionados em arquivos.",
+      "formato_do_console": "texto",
+      "sha256_fonte": "0a7ff193d33a6902f5184fc838d16a260320518d55d3246bd8c9b5f0e2ce001f",
+      "execucoes": {
+        "T01_vazio": {
+          "sha256_entrada": "4f3bcd001d9fa430c93c8f1b3e204706c5f790a89974cff5faede5972f408dbf",
+          "sha256_console": "fe82503bf8bebf063a29235a62de2deff01f24974b6189e7d209980ba3652f33",
+          "sha256_saida_conferida": "2f9e08d1af7e1d4db410187338fe92a3beaf8a4768b1bf86f992c99aa90e34cb"
+        },
+        "T02_prioridade": {
+          "sha256_entrada": "fc81a33427704527441b783f164c6af37ea23a8731d4918660ed035263a3e052",
+          "sha256_console": "529b78490d5f0d06a1a583f171f22fe1a1102dc3988c15acfd92c2a83425726d",
+          "sha256_saida_conferida": "0684776cb1f4862abd9676202a9e8b84f3e546b79a54964ffcf8b1dd2fc488bd"
+        },
+        "T03_sem_candidato": {
+          "sha256_entrada": "ae50b247c9d846591ea684e10374114e6ee1ed5a1ff5854f07a17894f46638e6",
+          "sha256_console": "6e96d581d2be3bdc6458113ce0b4d4509fb69407806c72e704587430320fea72",
+          "sha256_saida_conferida": "148ccec38e0ecb13cac7efb4dff2e2c24cebc82e355ef44102c8e652c0008bc3"
+        },
+        "T04_empate": {
+          "sha256_entrada": "08c0a261d346c1ffa6a91bdfb1f32232020b7310f112ac6915ad6d106dc9634f",
+          "sha256_console": "ff47313bc6e58c37b716110b9c34bae18c6665824a9d122e562d4958dbeb8a51",
+          "sha256_saida_conferida": "542b528b1b36c3a8f1c9381661888dfcf09cb896b134c15c448fe784da224fef"
+        },
+        "T05_validacao": {
+          "sha256_entrada": "98f547dc4bba6a63fa46033d51f93fecf89e5fe8dd61dc8c24d91242bbbf7e96",
+          "sha256_console": "3f6d6214d7d62731cf0d8efbb84f8b2f04c4be2d8a53872e73c9a666707d47b1",
+          "sha256_saida_conferida": "6aade707630d2ea6f0cf185835bf62eb64075a746306cd5956638c371cd85e5b"
+        },
+        "T06_limite": {
+          "sha256_entrada": "fcf27bff9874bfb6fd6064d15cdcb240e2d0b2cf9a8c6b1738390531b1385415",
+          "sha256_console": "d3514d073b6fc831b92e07cdddfa26d6bdd12b0ae80a2e38d6ddcb76978b3f4b",
+          "sha256_saida_conferida": "fde6a6bea50b95de9f05d418e094b887090f021cc593615cff009d0e9f48ebe1"
+        },
+        "lote1": {
+          "sha256_entrada": "1b8d76b714350ff824118848ec0b690fc1e9c61041b44b196f7430e2d3ffbe0a",
+          "sha256_console": "dfc241f5031aad8f6ac7ca05d1e819c88ccab630610682b86acaca51611f1ec9",
+          "sha256_saida_conferida": "b13317ce6ee0c5497816df2f1905b333bd5df23d7a0ca4cc20f1da7ae70ccad4"
+        },
+        "lote2": {
+          "sha256_entrada": "190e8e8314b8cd2b0e4298f051ac7b13bbbec85950e36e10075ee62ac7bd8d5e",
+          "sha256_console": "159c44487b8a9d4df18a92a66c5f122131d7f28531041757277ea1dca621e600",
+          "sha256_saida_conferida": "5410011dec40b336478510c170e47abab654ab2bf5d1cc9da1e123f9c8ef2953"
+        },
+        "lote3": {
+          "sha256_entrada": "49f34f17f5aff6eac801912a1b9a8a48cae30892b90be9326d5383e92befa5d0",
+          "sha256_console": "729ffcdc806bd594f9b60212e5f8e23bc1454e931179668b99d645379c2c29c7",
+          "sha256_saida_conferida": "17af55a6dcb3ae571db81cdb4dac0392905e19768319f782348de7689609f68d"
+        }
+      }
+    },
+    {
+      "id": "cpython",
+      "linguagem": "python",
+      "ambiente": "CPython 3.13.18",
+      "alvo": "Linux x86-64",
+      "como_foi_executado": "python3 pista_certa.py",
+      "formato_do_console": "texto",
+      "sha256_fonte": "63cb17a207369dc3bfec29c06707c9baf25f0a1e92d2fa5f45c48142ecba0109",
+      "execucoes": {
+        "T01_vazio": {
+          "sha256_entrada": "4f3bcd001d9fa430c93c8f1b3e204706c5f790a89974cff5faede5972f408dbf",
+          "sha256_console": "2f9e08d1af7e1d4db410187338fe92a3beaf8a4768b1bf86f992c99aa90e34cb",
+          "sha256_saida_conferida": "2f9e08d1af7e1d4db410187338fe92a3beaf8a4768b1bf86f992c99aa90e34cb"
+        },
+        "T02_prioridade": {
+          "sha256_entrada": "fc81a33427704527441b783f164c6af37ea23a8731d4918660ed035263a3e052",
+          "sha256_console": "0684776cb1f4862abd9676202a9e8b84f3e546b79a54964ffcf8b1dd2fc488bd",
+          "sha256_saida_conferida": "0684776cb1f4862abd9676202a9e8b84f3e546b79a54964ffcf8b1dd2fc488bd"
+        },
+        "T03_sem_candidato": {
+          "sha256_entrada": "ae50b247c9d846591ea684e10374114e6ee1ed5a1ff5854f07a17894f46638e6",
+          "sha256_console": "148ccec38e0ecb13cac7efb4dff2e2c24cebc82e355ef44102c8e652c0008bc3",
+          "sha256_saida_conferida": "148ccec38e0ecb13cac7efb4dff2e2c24cebc82e355ef44102c8e652c0008bc3"
+        },
+        "T04_empate": {
+          "sha256_entrada": "08c0a261d346c1ffa6a91bdfb1f32232020b7310f112ac6915ad6d106dc9634f",
+          "sha256_console": "542b528b1b36c3a8f1c9381661888dfcf09cb896b134c15c448fe784da224fef",
+          "sha256_saida_conferida": "542b528b1b36c3a8f1c9381661888dfcf09cb896b134c15c448fe784da224fef"
+        },
+        "T05_validacao": {
+          "sha256_entrada": "98f547dc4bba6a63fa46033d51f93fecf89e5fe8dd61dc8c24d91242bbbf7e96",
+          "sha256_console": "6aade707630d2ea6f0cf185835bf62eb64075a746306cd5956638c371cd85e5b",
+          "sha256_saida_conferida": "6aade707630d2ea6f0cf185835bf62eb64075a746306cd5956638c371cd85e5b"
+        },
+        "T06_limite": {
+          "sha256_entrada": "fcf27bff9874bfb6fd6064d15cdcb240e2d0b2cf9a8c6b1738390531b1385415",
+          "sha256_console": "fde6a6bea50b95de9f05d418e094b887090f021cc593615cff009d0e9f48ebe1",
+          "sha256_saida_conferida": "fde6a6bea50b95de9f05d418e094b887090f021cc593615cff009d0e9f48ebe1"
+        },
+        "lote1": {
+          "sha256_entrada": "1b8d76b714350ff824118848ec0b690fc1e9c61041b44b196f7430e2d3ffbe0a",
+          "sha256_console": "b13317ce6ee0c5497816df2f1905b333bd5df23d7a0ca4cc20f1da7ae70ccad4",
+          "sha256_saida_conferida": "b13317ce6ee0c5497816df2f1905b333bd5df23d7a0ca4cc20f1da7ae70ccad4"
+        },
+        "lote2": {
+          "sha256_entrada": "190e8e8314b8cd2b0e4298f051ac7b13bbbec85950e36e10075ee62ac7bd8d5e",
+          "sha256_console": "5410011dec40b336478510c170e47abab654ab2bf5d1cc9da1e123f9c8ef2953",
+          "sha256_saida_conferida": "5410011dec40b336478510c170e47abab654ab2bf5d1cc9da1e123f9c8ef2953"
+        },
+        "lote3": {
+          "sha256_entrada": "49f34f17f5aff6eac801912a1b9a8a48cae30892b90be9326d5383e92befa5d0",
+          "sha256_console": "17af55a6dcb3ae571db81cdb4dac0392905e19768319f782348de7689609f68d",
+          "sha256_saida_conferida": "17af55a6dcb3ae571db81cdb4dac0392905e19768319f782348de7689609f68d"
+        }
+      }
+    },
+    {
+      "id": "pypy",
+      "linguagem": "python",
+      "ambiente": "PyPy 7.3.19 · Python 3.11.11",
+      "alvo": "Linux x86-64",
+      "como_foi_executado": "pypy3 pista_certa.py",
+      "formato_do_console": "texto",
+      "sha256_fonte": "63cb17a207369dc3bfec29c06707c9baf25f0a1e92d2fa5f45c48142ecba0109",
+      "execucoes": {
+        "T01_vazio": {
+          "sha256_entrada": "4f3bcd001d9fa430c93c8f1b3e204706c5f790a89974cff5faede5972f408dbf",
+          "sha256_console": "2f9e08d1af7e1d4db410187338fe92a3beaf8a4768b1bf86f992c99aa90e34cb",
+          "sha256_saida_conferida": "2f9e08d1af7e1d4db410187338fe92a3beaf8a4768b1bf86f992c99aa90e34cb"
+        },
+        "T02_prioridade": {
+          "sha256_entrada": "fc81a33427704527441b783f164c6af37ea23a8731d4918660ed035263a3e052",
+          "sha256_console": "0684776cb1f4862abd9676202a9e8b84f3e546b79a54964ffcf8b1dd2fc488bd",
+          "sha256_saida_conferida": "0684776cb1f4862abd9676202a9e8b84f3e546b79a54964ffcf8b1dd2fc488bd"
+        },
+        "T03_sem_candidato": {
+          "sha256_entrada": "ae50b247c9d846591ea684e10374114e6ee1ed5a1ff5854f07a17894f46638e6",
+          "sha256_console": "148ccec38e0ecb13cac7efb4dff2e2c24cebc82e355ef44102c8e652c0008bc3",
+          "sha256_saida_conferida": "148ccec38e0ecb13cac7efb4dff2e2c24cebc82e355ef44102c8e652c0008bc3"
+        },
+        "T04_empate": {
+          "sha256_entrada": "08c0a261d346c1ffa6a91bdfb1f32232020b7310f112ac6915ad6d106dc9634f",
+          "sha256_console": "542b528b1b36c3a8f1c9381661888dfcf09cb896b134c15c448fe784da224fef",
+          "sha256_saida_conferida": "542b528b1b36c3a8f1c9381661888dfcf09cb896b134c15c448fe784da224fef"
+        },
+        "T05_validacao": {
+          "sha256_entrada": "98f547dc4bba6a63fa46033d51f93fecf89e5fe8dd61dc8c24d91242bbbf7e96",
+          "sha256_console": "6aade707630d2ea6f0cf185835bf62eb64075a746306cd5956638c371cd85e5b",
+          "sha256_saida_conferida": "6aade707630d2ea6f0cf185835bf62eb64075a746306cd5956638c371cd85e5b"
+        },
+        "T06_limite": {
+          "sha256_entrada": "fcf27bff9874bfb6fd6064d15cdcb240e2d0b2cf9a8c6b1738390531b1385415",
+          "sha256_console": "fde6a6bea50b95de9f05d418e094b887090f021cc593615cff009d0e9f48ebe1",
+          "sha256_saida_conferida": "fde6a6bea50b95de9f05d418e094b887090f021cc593615cff009d0e9f48ebe1"
+        },
+        "lote1": {
+          "sha256_entrada": "1b8d76b714350ff824118848ec0b690fc1e9c61041b44b196f7430e2d3ffbe0a",
+          "sha256_console": "b13317ce6ee0c5497816df2f1905b333bd5df23d7a0ca4cc20f1da7ae70ccad4",
+          "sha256_saida_conferida": "b13317ce6ee0c5497816df2f1905b333bd5df23d7a0ca4cc20f1da7ae70ccad4"
+        },
+        "lote2": {
+          "sha256_entrada": "190e8e8314b8cd2b0e4298f051ac7b13bbbec85950e36e10075ee62ac7bd8d5e",
+          "sha256_console": "5410011dec40b336478510c170e47abab654ab2bf5d1cc9da1e123f9c8ef2953",
+          "sha256_saida_conferida": "5410011dec40b336478510c170e47abab654ab2bf5d1cc9da1e123f9c8ef2953"
+        },
+        "lote3": {
+          "sha256_entrada": "49f34f17f5aff6eac801912a1b9a8a48cae30892b90be9326d5383e92befa5d0",
+          "sha256_console": "17af55a6dcb3ae571db81cdb4dac0392905e19768319f782348de7689609f68d",
+          "sha256_saida_conferida": "17af55a6dcb3ae571db81cdb4dac0392905e19768319f782348de7689609f68d"
+        }
+      }
+    }
+  ]
+}

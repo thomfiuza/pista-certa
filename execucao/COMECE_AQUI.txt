@@ -1,0 +1,83 @@
+PISTA CERTA | TESTAR FORA DO SITE
+Triagem de achados e perdidos no campus · UFTM
+Equipe: Renato Luiz Carlucci, Cristyan Ribeiro e Thomaz Fiuza.
+
+O que abrir
+-----------
+Escolha UM dos arquivos em codigos/; cada um já é o programa inteiro. Não
+precisa instalar o Git, montar um projeto ou usar o site da apresentação.
+Extraia o ZIP antes de abrir os arquivos. Use texto em UTF-8.
+
+PRIMEIRO TESTE: A GARRAFA DA BIBLIOTECA (T02)
+1. Abra o fonte na linguagem correta. Em um editor online, também pode
+   substituir todo o exemplo padrão pelo conteúdo do arquivo. Não copie
+   números de linha do relatório nem um trecho isolado de função.
+2. Abra entradas/T02_prioridade.txt. Em um compilador online, cole o
+   conteúdo em Entrada / stdin; NÃO cole os números no editor do código.
+   Se o console for interativo, execute e responda com um valor por linha.
+   O último 0 escolhe Sair. Cada caso deve começar com uma nova execução.
+3. No resultado, procure estas três linhas, nessa ordem:
+
+   FORTE #2 | Garrafa | Azul | Biblioteca
+   POSSÍVEL #1 | Garrafa | Azul | Quadra
+   Total de candidatos: 2
+
+   A ficha #3 é um casaco e não entra. O console também mostra menus e o
+   encerramento: a referência INTEGRAL está em saidas/T02_prioridade.txt.
+   As outras cinco entradas têm uma saída correspondente com o mesmo nome.
+
+PORTUGOL (.por)
+Dialeto Portugol Studio: programa { ... funcao inicio() ... }. No Studio,
+abra codigos/pista_certa.por e execute. No navegador: https://portugol.dev/
+→ Abrir arquivo → escolha o .por → Executar. Depois do primeiro menu, cole
+as linhas na área Saída ou digite uma por vez. Se a última linha estiver
+esperando, pressione Enter. O Webstudio repete as respostas digitadas e
+acrescenta o tempo de execução; essas linhas não são do algoritmo.
+VisuAlg usa outra sintaxe: não basta mudar a extensão para .alg.
+
+C (.c)
+Use um compilador de C com biblioteca padrão de console (C99 ou posterior;
+C11 recomendado). Não há dependências externas. Em um site que só permita
+main.c, cole o conteúdo de codigos/pista_certa.c nesse arquivo e selecione C.
+Exemplo em um terminal com GCC, a partir da pasta extraída:
+
+   gcc -std=c11 -Wall -Wextra -pedantic codigos/pista_certa.c -o pista_certa
+   ./pista_certa < entradas/T02_prioridade.txt
+
+Com Clang, troque gcc por clang. No Windows com MinGW e Prompt de Comando
+(cmd.exe), use:
+
+   gcc -std=c11 codigos\pista_certa.c -o pista_certa.exe
+   pista_certa.exe < entradas\T02_prioridade.txt
+
+No PowerShell, para o teste com os números de entrada:
+   Get-Content entradas\T02_prioridade.txt | .\pista_certa.exe
+
+PYTHON (.py)
+Use Python 3 com suporte a f-strings (3.6+; prefira uma versão atual).
+Não precisa de pip. Em editor online, escolha Python 3 e substitua todo o
+conteúdo de main.py pelo código do arquivo .py. Em um terminal:
+
+   python3 codigos/pista_certa.py < entradas/T02_prioridade.txt
+
+No Windows com o inicializador py, em cmd.exe:
+   py -3 codigos\pista_certa.py < entradas\T02_prioridade.txt
+
+Em PowerShell:
+   Get-Content entradas\T02_prioridade.txt | py -3 codigos\pista_certa.py
+
+SE O RESULTADO PARECER DIFERENTE
+• Só apareceu o menu? O programa está esperando entrada. Entregue o caso
+  completo, uma linha de cada vez, com o 0 final. Não use barras ou vírgulas.
+• Acentos estranhos? Use UTF-8 no arquivo, no compilador e no console.
+  Em terminais do Windows, verifique a página de código (chcp 65001) e,
+  para Python recente, pode usar py -3 -X utf8. LF/CRLF são finais de linha.
+• Erro logo no início? Confira extensão, linguagem e dialeto. C90, Python
+  2, VisuAlg e sites sem entrada padrão não são os ambientes deste projeto.
+• Ainda diverge? Anote ambiente/versão, o caso, a primeira linha diferente
+  ou a mensagem exata. Um limite da plataforma não é uma prova de erro na
+  regra. Também não há garantia para todo compilador, versão ou sistema.
+
+CONFERENCIA.txt lista os testes reais e seus limites. SHA256.txt permite
+verificar os arquivos deste kit. O balcão visual não compila os fontes: a
+execução do programa acontece no ambiente que você escolheu.

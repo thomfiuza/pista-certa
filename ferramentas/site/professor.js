@@ -4,6 +4,7 @@ const resumos={T01:'Ao buscar sem nenhum cadastro, o programa deve avisar que o 
 function preencher(id,op){const s=$(id);for(const [v,t] of Object.entries(op))s.add(new Option(t,v));}
 function baixar(id,nome,txt,tipo='text/plain'){const a=$(id);a.download=nome;a.href='data:'+tipo+';charset=utf-8,'+encodeURIComponent(txt);}
 function iniciarProfessor(){
+    iniciarExterno();
     for(const id of ['#req-lang','#teste-lang','#mat-lang'])preencher(id,LINGUAS);
     D.req.forEach((r,i)=>$('#req-select').add(new Option(r.nome,i)));$('#req-select').value='1';
     for(const [id,c] of Object.entries(D.basicos))$('#teste-select').add(new Option(id+' · '+c.titulo,id));$('#teste-select').value='T02';
@@ -13,7 +14,7 @@ function iniciarProfessor(){
     for(const id of ['#lote','#mat-lang','#q-tipo','#q-cor','#q-local'])$(id).onchange=renderMatriz;
     $('#req-caso').addEventListener('click',()=>{$('#teste-select').value=D.req[+$('#req-select').value].caso;$('#teste-lang').value=$('#req-lang').value;});
 }
-function prepararProfessor(rota){if(rota==='codigo')renderCodigo();if(rota==='testes')renderTeste();if(rota==='matriz')renderMatriz();}
+function prepararProfessor(rota){if(rota==='executar')renderExterno(false);if(rota==='codigo')renderCodigo();if(rota==='testes')renderTeste();if(rota==='matriz')renderMatriz();}
 function renderCodigo(){const r=D.req[+$('#req-select').value],lang=$('#req-lang').value,nome='pista_certa.'+EXT[lang];$('#req-title').textContent=r.curto;$('#req-intro').textContent=r.ideia;const t=$('#recortes');t.replaceChildren();
     for(const bloco of r.blocos){const d=bloco.registros[lang],box=el('div','codeframe'),cap=el('div','codecap'),a=el('a','','L'+d.ini+'–'+d.fim+' no GitHub ↗');a.href=d.url;a.target='_blank';a.rel='noopener noreferrer';cap.append(el('b','',bloco.nome),a);const pre=el('pre','console dark',d.texto.split('\n').map((s,i)=>String(d.ini+i).padStart(2,' ')+'  '+s).join('\n'));pre.tabIndex=0;box.append(cap,pre);t.append(box);}
     $('#req-caso').textContent='Conferir o teste '+r.caso+' →';$('#fonte-inteiro').textContent=D.codigos[lang];$('#fonte-inteiro').scrollTop=0;$('#fonte-download').textContent='Baixar '+nome+' ↓';baixar('#fonte-download',nome,D.codigos[lang]);
