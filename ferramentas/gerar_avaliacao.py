@@ -1,5 +1,4 @@
-"""Gera docs/avaliacao.html, sem rede. A ficha PDF é um anexo editorial independente."""
-import base64
+"""Prepara evidências validadas para a área do professor, sem rede."""
 import csv
 import io
 import json
@@ -32,7 +31,7 @@ REQUISITOS = [
 ]
 TITULOS = ['Cadastro vazio','Prioridade e filtro de tipo','Nenhum candidato','Empate entre pistas','Entrada inválida','Limite de capacidade']
 
-def gerar():
+def dados_da_avaliacao():
     basicos, consultas, linhas = a.validar_acervo()
     textos = {k: a.ler(ROOT/'codigos'/('pista_certa.'+ext)) for k,ext in a.LINGUAS.items()}
     req=[]
@@ -56,14 +55,14 @@ def gerar():
         contagens[k]={x:sum(r[-2]==x for r in rs) for x in ['FORTE','POSSÍVEL','NÃO EXIBIDO']}
         for lote,id_,ta,ca,la,tq,cq,lq,esp,obs,ordem in rs:
             w.writerow([k,lote,id_,a.TIPOS[ta],a.CORES[ca],a.LOCAIS[la],a.TIPOS[tq],a.CORES[cq],a.LOCAIS[lq],esp,obs,ordem])
-    base=ROOT/'testes'/'matriz'; docs=ROOT/'docs'; tpl=ROOT/'ferramentas'/'site'/'avaliacao.html.in'
+    base=ROOT/'testes'/'matriz'
     info={'req':req,'basicos':basicos,'consultas':consultas,'contagens':contagens,'tipos':a.TIPOS,'cores':a.CORES,'locais':a.LOCAIS,
           'csv':s.getvalue(),'entradasLote':{str(i):a.entrada(i) for i in a.COD},'base':BASE,
           'stdout':{k:{str(i):a.ler(base/k/f'lote{i}.txt') for i in a.COD} for k in a.LINGUAS},
           'meta':{k:json.loads(a.ler(base/k/'fonte.json')) for k in a.LINGUAS}}
-    guia=tpl.read_text(encoding='utf-8').replace('@@AUDITORIA@@',json.dumps(info,ensure_ascii=False,separators=(',',':')).replace('<','\\u003c'))
-    guia=guia.replace('@@FICHA@@',base64.b64encode((docs/'Ficha_de_verificacao.pdf').read_bytes()).decode('ascii'))
-    assert '@@' not in guia
-    (docs/'avaliacao.html').write_text(guia,encoding='utf-8'); print('Guia gerado com dados de 18 testes funcionais e 9 execuções complementares.')
+    info['codigos'] = textos
+    return info
 
-if __name__=='__main__': gerar()
+if __name__ == '__main__':
+    from gerar_site import gerar_paginas
+    gerar_paginas()

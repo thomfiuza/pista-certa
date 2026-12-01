@@ -64,8 +64,8 @@ O verificador lê as seis entradas, executa o comando informado e compara todas 
 
 ## O que revisar como grupo antes da entrega
 
-1. Preencham os nomes e as matrículas. Confirmem com o professor se o dialeto Portugol Studio é o aceito; o exemplo `escreval` mencionado na orientação é típico do VisuAlg.
+1. Confiram os nomes do trio na primeira página. As matrículas ficam apenas no relatório privado para o professor; não publiquem essa cópia no repositório. Confirmem com o professor se o dialeto Portugol Studio é o aceito; o exemplo `escreval` mencionado na orientação é típico do VisuAlg.
 2. Refaçam pelo menos a demonstração T02 nas três linguagens e confiram os demais testes. Se alterarem opções, critérios ou mensagens, atualizem código, saídas e relatório juntos.
-3. Para estudar o programa, uma pessoa pode seguir o cadastro pelos vetores, outra pode explicar o filtro de tipo, outra pode testar empates e outra revisar as entradas inválidas. Troquem os papéis para que todos consigam explicar o caminho completo de uma consulta.
+3. Para estudar em trio, uma pessoa pode seguir o cadastro pelos vetores; outra, explicar o filtro de tipo; e a terceira, testar empates e entradas inválidas. Troquem os papéis para que todos consigam explicar o caminho completo de uma consulta.
 4. A parte técnica da conclusão já está escrita. No espaço reservado, registrem a divisão real das tarefas, uma dificuldade concreta, como ela foi resolvida e o que mudou no entendimento do grupo. Não atribuam experiências ou contribuições que não aconteceram.
 5. Salvem o Word revisado e gerem o PDF final. Não é necessário enviar executáveis nem instalar nada além do ambiente correspondente a cada linguagem.

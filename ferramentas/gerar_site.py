@@ -1,42 +1,30 @@
-"""Reconstrói a página estática a partir dos mesmos códigos e saídas do relatório."""
-from pathlib import Path
+"""Gera duas entradas para uma mesma navegação: balcão ou área do professor."""
 import base64
 import json
+from pathlib import Path
+from gerar_avaliacao import dados_da_avaliacao
 
-raiz = Path(__file__).resolve().parents[1]
-fonte = Path(__file__).resolve().parent / 'site'
-nomes = {'por': 'portugol', 'c': 'c', 'py': 'python'}
-codigos = {k: (raiz / 'codigos' / f'pista_certa.{k}').read_text(encoding='utf-8') for k in nomes}
-funcoes = {}
-for k, texto in codigos.items():
-    if k == 'por':
-        trecho = texto.split('    funcao inteiro pontuar(', 1)[1].split('\n    funcao buscar', 1)[0]
-        funcoes[k] = '\n'.join(l[4:] if l.startswith('    ') else l for l in ('    funcao inteiro pontuar(' + trecho).rstrip().splitlines())
-    elif k == 'c':
-        funcoes[k] = 'static int pontuar(' + texto.split('static int pontuar(', 1)[1].split('\nstatic void buscar', 1)[0].rstrip()
-    else:
-        funcoes[k] = 'def pontuar(' + texto.split('def pontuar(', 1)[1].split('\ndef buscar', 1)[0].rstrip()
-casos = {}
-for caminho in sorted((raiz / 'testes' / 'entradas').glob('T*.txt')):
-    casos[caminho.stem[:3]] = {
-        'entrada': caminho.read_text(encoding='utf-8'),
-        'saida': {k: (raiz / 'testes' / 'saidas' / pasta / caminho.name).read_text(encoding='utf-8') for k, pasta in nomes.items()}
-    }
-assert len(casos) == 6 and all(len(set(c['saida'].values())) == 1 for c in casos.values())
-modelo = (fonte / 'pagina.html.in').read_text(encoding='utf-8')
-dados = json.dumps({'codigos': codigos, 'funcoes': funcoes, 'casos': casos}, ensure_ascii=False, separators=(',', ':')).replace('<', '\\u003c')
-for marca, valor in [('@@ESTILO@@', (fonte / 'estilo.css').read_text(encoding='utf-8')), ('@@DADOS@@', dados), ('@@APP@@', (fonte / 'balcao.js').read_text(encoding='utf-8'))]:
-    assert modelo.count(marca) == 1
-    modelo = modelo.replace(marca, valor)
-for ext in ['pdf', 'docx']:
-    marca = '@@' + ext.upper() + '@@'
-    assert modelo.count(marca) == 1
-    modelo = modelo.replace(marca, base64.b64encode((raiz / f'Relatorio_Pista_Certa.{ext}').read_bytes()).decode('ascii'))
-pasta = raiz / 'docs'
-pasta.mkdir(exist_ok=True)
-(pasta / 'index.html').write_text(modelo, encoding='utf-8')
-(pasta / '.nojekyll').touch()
-print('Página gerada: docs/index.html — código, testes e relatórios incorporados.')
-# O roteiro técnico expõe apenas evidências validadas e não modifica o relatório do grupo.
-from gerar_avaliacao import gerar as gerar_roteiro
-gerar_roteiro()
+ROOT = Path(__file__).resolve().parents[1]
+TPL = ROOT/'ferramentas'/'site'
+
+def ler(nome):
+    return (TPL/nome).read_text(encoding='utf-8')
+
+def gerar_paginas():
+    dados = json.dumps(dados_da_avaliacao(),ensure_ascii=False,separators=(',',':')).replace('<','\\u003c')
+    pagina = ler('pagina.html.in').replace('@@PROFESSOR@@',ler('avaliacao.html.in'))
+    for marca,valor in [('@@CSS@@',ler('estilo.css')),('@@DADOS@@',dados),('@@APP@@',ler('balcao.js')),('@@PAINEIS@@',ler('professor.js'))]:
+        assert pagina.count(marca)==1, marca
+        pagina=pagina.replace(marca,valor)
+    for marca,arquivo in [('@@PDF@@','Relatorio_Pista_Certa.pdf'),('@@WORD@@','Relatorio_Pista_Certa.docx'),('@@FICHA@@','docs/Ficha_de_verificacao.pdf')]:
+        assert pagina.count(marca)==1, marca
+        pagina=pagina.replace(marca,base64.b64encode((ROOT/arquivo).read_bytes()).decode('ascii'))
+    pasta=ROOT/'docs'; pasta.mkdir(exist_ok=True)
+    for nome,entrada,titulo in [('index.html','inicio','Achados e perdidos do campus'),('avaliacao.html','professor','Para o professor')]:
+        html=pagina.replace('@@ENTRADA@@',entrada).replace('@@TITULO@@',titulo)
+        assert '@@' not in html
+        (pasta/nome).write_text(html,encoding='utf-8')
+    (pasta/'.nojekyll').touch()
+    print('Balcão e área do professor gerados; os dois endereços funcionam também offline.')
+
+if __name__=='__main__': gerar_paginas()
